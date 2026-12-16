@@ -1,4 +1,35 @@
-/*
-  Переменные для вашего проекта
-  и их переопределение под различные устройства
-*/
+:root {
+  --font-family: 'IBM Plex Mono', monospace;
+  --font-size: 18px;
+  --page-padding: 10px;
+  --section-spacing: 50px;
+  --content-spacing: 40px;
+  --card-spacing: 20px;
+  --title-size: clamp(7.25rem, 7.0115rem + 1.0178vw, 7.5rem);
+  color-scheme: dark;
+  --page-background: #000028;
+  --background-image: url('../images/cover-image-dark.png');
+  --text-color: #f1b2ce;
+  --accent-color: #ff0070;
+  --heading-color: #ff0070;
+  --highlight-color: #000028;
+  --title-color: #db00ff;
+  --button-hover-color: rgb(255 0 112 / 40%);
+  --rec-display: flex;
+}
+
+@media (width >= 768px) {
+  :root {
+    --page-padding: 20px;
+    --section-spacing: 80px;
+    --content-spacing: 60px;
+    --title-size: clamp(7.5rem, 0.5625rem + 14.4531vw, 9.8125rem);
+    --section-title-width: calc((100% - var(--card-spacing, 20px)) / 3);
+  }
+}
+
+@media (width >= 1024px) {
+  :root {
+    --section-title-width: calc((100% - 2 * var(--card-spacing, 20px)) / 3);
+  }
+}
